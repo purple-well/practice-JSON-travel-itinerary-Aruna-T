@@ -1,42 +1,62 @@
 {
-    "tripName": "Incredible India Adventure 2026",
-    "traveler": {
-        "name": "Aruna Tara",
-        "contact": {
-            "email": "arunatara@gmail.com",
-            "phone": "+1-623-123-4567"
-        }
-    },
-    "destinations": [
+  "tripName": "Incredible India Adventure 2026",
+  "traveler": {
+    "name": "Aruna Tara",
+    "contact": {
+      "email": "arunatara@gmail.com",
+      "phone": "+1-623-123-4567"
+    }
+  },
+  "destinations": [
+    {
+      "location": "New Delhi, India",
+      "arrivalDate": "2026-08-10",
+      "departureDate": "2026-08-14",
+      "activities": [
         {
-            "location": "New Delhi, India",
-            "arrivalDate": "2026-08-10",
-            "departureDate": "2026-08-14",
-            "activities": [
-                {
-                    "title": "Visit the Taj Mahal",
-                    "time": "9:00 AM"
-                },
-                {
-                    "title": "Explore Red Fort",
-                    "time": "2:00 PM"
-                }
-            ]
+          "title": "Visit the Taj Mahal",
+          "time": "9:00 AM"
         },
         {
-            "location": "Jaipur, India",
-            "arrivalDate": "2026-08-15",
-            "departureDate": "2026-08-19",
-            "activities": [
-                {
-                    "title": "Tour Amber Fort",
-                    "time": "10:30 AM"
-                },
-                {
-                    "title": "Visit Hawa Mahal",
-                    "time": "3:30 PM"
-                }
-            ]
+          "title": "Explore Red Fort",
+          "time": "2:00 PM"
         }
-    ]
+      ],
+      "transportation": [
+        {
+          "mode": "Flight",
+          "cost": 6500
+        },
+        {
+          "mode": "Metro",
+          "cost": 150
+        }
+      ]
+    },
+    {
+      "location": "Jaipur, India",
+      "arrivalDate": "2026-08-15",
+      "departureDate": "2026-08-19",
+      "activities": [
+        {
+          "title": "Tour Amber Fort",
+          "time": "10:30 AM"
+        },
+        {
+          "title": "Visit Hawa Mahal",
+          "time": "3:30 PM"
+        }
+      ],
+      "transportation": [
+        {
+          "mode": "Flight",
+          "cost": 11000
+        },
+        {
+          "mode": "Train",
+          "cost": 1200
+        }
+      ]
+    }
+  ]
 }
